@@ -23,7 +23,7 @@
 <td><code>POST</code></td>
 <td>—</td>
 <td><code>InboundLicenses</code>: <code>[String]</code>, <code>OutboundLicense</code>: <code>String</code>,
-<td><ul><li><code>200</code>: OK</li><li><code>400</code>: Invalid limit value</li><li><code>400</code>: Invalid offset value</li><li><code>404</code>: Package not found</li><li><code>404</code>: Package version not found</li></ul></td>
+<td><ul><li><code>200</code>: OK</li></ul></td>
 <td>
 <code>
 True / False / DUC </code>
