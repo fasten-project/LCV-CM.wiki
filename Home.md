@@ -30,7 +30,7 @@ True / False / DUC </code>
 </td>
 </tr>
 <tr>
-<td align="center">&#x2705;<br/><sub>Missing:<br/> <a href="https://github.com/fasten-project/fasten/issues/89">tests</a></sub></td>
+<td align="center">&#x2705;</td>
 <td><code>/LicenseInput</code></td>
 <td><code>POST</code></td>
 <td>—</td>
@@ -42,7 +42,7 @@ verbose log </code>
 </td>
 </tr>
 <tr>
-<td align="center">&#x2705;<br/><sub>Missing:<br/> <a href="https://github.com/fasten-project/fasten/issues/89">tests</a></sub></td>
+<td align="center">&#x2705;</td>
 <td><code>/LicenseInputSPDXFlag</code></td>
 <td><code>POST</code></td>
 <td>—</td>
