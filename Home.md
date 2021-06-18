@@ -51,7 +51,16 @@ verbose log </code>
 True / False / DUC </code>
 </td>
 </tr>
+<tr>
+<td align="center">&#x2705;</td>
+<td><code>/LicenseInputSPDX</code></td>
+<td><code>POST</code></td>
+<td>—</td>
+<td><code>InboundLicenses</code>: <code>[String]</code>, <code>OutboundLicense</code>: <code>String</code>,
+<td><ul><li><code>200</code>: OK</li></ul></td><td>
+<code>
+verbose log </code>
+</td>
+</tr>
 </tbody>
 </table>
-
-
